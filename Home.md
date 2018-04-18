@@ -1,4 +1,4 @@
-**How to use the files**
+### How to use the files
 It should be as easy as cloning the repo and running 
 ```js
 npm install
@@ -9,5 +9,5 @@ When you want to start your server run the following command in the terminal
 node server.js
 ```
 
-** How to host your site on Heroku**
+### How to host your site on Heroku
 Follow [this tutorial](https://github.com/craigprotzel/Mashups/tree/master/_Help/How_To/Heroku_Node_Deploy)
